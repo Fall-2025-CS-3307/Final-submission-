@@ -1,0 +1,42 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/untitled_autogen.dir/AutogenUsed.txt"
+  "CMakeFiles/untitled_autogen.dir/ParseCache.txt"
+  "untitled_autogen"
+  "CMakeFiles/untitled.dir/main.cpp.o"
+  "CMakeFiles/untitled.dir/main.cpp.o.d"
+  "CMakeFiles/untitled.dir/mainwindow.cpp.o"
+  "CMakeFiles/untitled.dir/mainwindow.cpp.o.d"
+  "CMakeFiles/untitled.dir/src/admin/admindashboard.cpp.o"
+  "CMakeFiles/untitled.dir/src/admin/admindashboard.cpp.o.d"
+  "CMakeFiles/untitled.dir/src/admin/adminlogindialog.cpp.o"
+  "CMakeFiles/untitled.dir/src/admin/adminlogindialog.cpp.o.d"
+  "CMakeFiles/untitled.dir/src/auth/authmanager.cpp.o"
+  "CMakeFiles/untitled.dir/src/auth/authmanager.cpp.o.d"
+  "CMakeFiles/untitled.dir/src/auth/sessionmanager.cpp.o"
+  "CMakeFiles/untitled.dir/src/auth/sessionmanager.cpp.o.d"
+  "CMakeFiles/untitled.dir/src/auth/user.cpp.o"
+  "CMakeFiles/untitled.dir/src/auth/user.cpp.o.d"
+  "CMakeFiles/untitled.dir/src/database/databasemanager.cpp.o"
+  "CMakeFiles/untitled.dir/src/database/databasemanager.cpp.o.d"
+  "CMakeFiles/untitled.dir/src/ui/cartpage.cpp.o"
+  "CMakeFiles/untitled.dir/src/ui/cartpage.cpp.o.d"
+  "CMakeFiles/untitled.dir/src/ui/orderhistorypage.cpp.o"
+  "CMakeFiles/untitled.dir/src/ui/orderhistorypage.cpp.o.d"
+  "CMakeFiles/untitled.dir/src/ui/productbrowsepage.cpp.o"
+  "CMakeFiles/untitled.dir/src/ui/productbrowsepage.cpp.o.d"
+  "CMakeFiles/untitled.dir/src/ui/productlistingpage.cpp.o"
+  "CMakeFiles/untitled.dir/src/ui/productlistingpage.cpp.o.d"
+  "CMakeFiles/untitled.dir/src/ui/protectedpage.cpp.o"
+  "CMakeFiles/untitled.dir/src/ui/protectedpage.cpp.o.d"
+  "CMakeFiles/untitled.dir/untitled_autogen/mocs_compilation.cpp.o"
+  "CMakeFiles/untitled.dir/untitled_autogen/mocs_compilation.cpp.o.d"
+  "untitled.app/Contents/MacOS/untitled"
+  "untitled.pdb"
+  "untitled_autogen/mocs_compilation.cpp"
+  "untitled_autogen/timestamp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/untitled.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

@@ -1,0 +1,44 @@
+\chapter{Marketplace Management System}
+\hypertarget{md__r_e_a_d_m_e}{}\label{md__r_e_a_d_m_e}\index{Marketplace Management System@{Marketplace Management System}}
+\label{md__r_e_a_d_m_e_autotoc_md0}%
+\Hypertarget{md__r_e_a_d_m_e_autotoc_md0}%
+
+
+A robust, role-\/based e-\/commerce platform developed in C++ using Qt for the CS3307 Software Engineering course. The application supports buyers, sellers, and admins, each with distinct permissions and interfaces.
+
+\DoxyHorRuler{0}
+\hypertarget{md__r_e_a_d_m_e_autotoc_md2}{}\doxysection{\texorpdfstring{Project Overview}{Project Overview}}\label{md__r_e_a_d_m_e_autotoc_md2}
+This system replicates an online marketplace experience with\+:
+\begin{DoxyItemize}
+\item {\bfseries{Secure login/registration}}
+\item {\bfseries{Product browsing \& filtering}}
+\item {\bfseries{Shopping cart \& order management}}
+\item {\bfseries{Seller inventory tools}}
+\item {\bfseries{Admin-\/level user and product control}}
+\item {\bfseries{Sales analytics dashboard}}
+\end{DoxyItemize}
+
+Built from scratch to practice real-\/world software engineering principles, including layered architecture, modular design, task tracking in Jira, and version control with Git.
+
+\DoxyHorRuler{0}
+\hypertarget{md__r_e_a_d_m_e_autotoc_md4}{}\doxysection{\texorpdfstring{Build \& Run Instructions}{Build \& Run Instructions}}\label{md__r_e_a_d_m_e_autotoc_md4}
+\hypertarget{md__r_e_a_d_m_e_autotoc_md5}{}\doxysubsection{\texorpdfstring{Requirements}{Requirements}}\label{md__r_e_a_d_m_e_autotoc_md5}
+
+\begin{DoxyItemize}
+\item Qt 5.\+15+ or Qt 6.\+x
+\item C++17 or newer
+\item SQLite (bundled with Qt)
+\item {\ttfamily qmake} or {\ttfamily CMake}
+\end{DoxyItemize}\hypertarget{md__r_e_a_d_m_e_autotoc_md6}{}\doxysection{\texorpdfstring{Default Admin Credentials}{Default Admin Credentials}}\label{md__r_e_a_d_m_e_autotoc_md6}
+To access the Admin Dashboard, use the following credentials\+:
+
+
+\begin{DoxyItemize}
+\item {\bfseries{Email}}\+: {\ttfamily admin@marketplace.\+com}
+\item {\bfseries{Password}}\+: {\ttfamily admin123}
+\end{DoxyItemize}
+
+\begin{quote}
+This default admin account is auto-\/created when the database is initialized for the first time. You can modify or delete it via the admin dashboard once logged in. \end{quote}
+\hypertarget{md__r_e_a_d_m_e_autotoc_md7}{}\doxysubsection{\texorpdfstring{Steps to Build (using qmake)}{Steps to Build (using qmake)}}\label{md__r_e_a_d_m_e_autotoc_md7}
+\`{}\`{}\`{}bash qmake make ./\+Marketplace\+App 

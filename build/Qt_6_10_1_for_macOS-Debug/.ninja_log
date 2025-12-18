@@ -1,0 +1,20 @@
+# ninja log v6
+2	1358	1766026056263901568	untitled_autogen/timestamp	65a74864769c315e
+2	1358	1766026056263901568	untitled_autogen/mocs_compilation.cpp	65a74864769c315e
+2	1358	1766026056263901568	/Users/muska/Desktop/Final_Completed/build/Qt_6_10_1_for_macOS-Debug/untitled_autogen/timestamp	65a74864769c315e
+2	1358	1766026056263901568	/Users/muska/Desktop/Final_Completed/build/Qt_6_10_1_for_macOS-Debug/untitled_autogen/mocs_compilation.cpp	65a74864769c315e
+1360	2251	1766026056275836733	CMakeFiles/untitled.dir/src/auth/user.cpp.o	77466075df82ca08
+1360	2916	1766026056275928233	CMakeFiles/untitled.dir/src/auth/authmanager.cpp.o	d401ee038637be90
+1361	2969	1766026056276024191	CMakeFiles/untitled.dir/src/auth/sessionmanager.cpp.o	cd207238884fcb37
+1361	3055	1766026056276705105	CMakeFiles/untitled.dir/src/ui/protectedpage.cpp.o	6c889f178f446b41
+1361	3473	1766026056276587022	CMakeFiles/untitled.dir/src/database/databasemanager.cpp.o	fd11403dfe7b11fc
+1363	3484	1766026056278377015	CMakeFiles/untitled.dir/src/ui/productlistingpage.cpp.o	9af3266a02ac2458
+1363	3534	1766026056278176516	CMakeFiles/untitled.dir/src/ui/orderhistorypage.cpp.o	7d54ad37540bfd2e
+1363	3557	1766026056278282724	CMakeFiles/untitled.dir/src/ui/cartpage.cpp.o	7fae15a57d0ca97
+2251	3623	1766026057166704005	CMakeFiles/untitled.dir/src/admin/adminlogindialog.cpp.o	a3e6071261ff3b7e
+1360	3726	1766026056275641942	CMakeFiles/untitled.dir/main.cpp.o	e1a44c952815eded
+1360	3753	1766026056275743400	CMakeFiles/untitled.dir/mainwindow.cpp.o	cf8436149a1f8ee3
+1364	3824	1766026056279608386	CMakeFiles/untitled.dir/src/ui/productbrowsepage.cpp.o	bbfb20bb92c8e321
+1360	3854	1766026056275490234	CMakeFiles/untitled.dir/untitled_autogen/mocs_compilation.cpp.o	7e02fafc338dca31
+2917	4081	1766026057832064427	CMakeFiles/untitled.dir/src/admin/admindashboard.cpp.o	a1a3ef124b60bc51
+4081	4184	1766026058996077794	untitled.app/Contents/MacOS/untitled	712e62b1cb6983e5

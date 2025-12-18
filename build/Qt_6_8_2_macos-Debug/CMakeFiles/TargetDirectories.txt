@@ -1,0 +1,9 @@
+/Users/shazlimekrani/Desktop/Final_Completed/build/Qt_6_8_2_macos-Debug/CMakeFiles/untitled.dir
+/Users/shazlimekrani/Desktop/Final_Completed/build/Qt_6_8_2_macos-Debug/CMakeFiles/edit_cache.dir
+/Users/shazlimekrani/Desktop/Final_Completed/build/Qt_6_8_2_macos-Debug/CMakeFiles/rebuild_cache.dir
+/Users/shazlimekrani/Desktop/Final_Completed/build/Qt_6_8_2_macos-Debug/CMakeFiles/list_install_components.dir
+/Users/shazlimekrani/Desktop/Final_Completed/build/Qt_6_8_2_macos-Debug/CMakeFiles/install.dir
+/Users/shazlimekrani/Desktop/Final_Completed/build/Qt_6_8_2_macos-Debug/CMakeFiles/install/local.dir
+/Users/shazlimekrani/Desktop/Final_Completed/build/Qt_6_8_2_macos-Debug/CMakeFiles/install/strip.dir
+/Users/shazlimekrani/Desktop/Final_Completed/build/Qt_6_8_2_macos-Debug/CMakeFiles/untitled_autogen_timestamp_deps.dir
+/Users/shazlimekrani/Desktop/Final_Completed/build/Qt_6_8_2_macos-Debug/CMakeFiles/untitled_autogen.dir
